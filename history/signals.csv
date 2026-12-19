@@ -93,4 +93,5 @@ date,growth_score,growth_label,inflation_score,inflation_label,policy_score,poli
 2026-12-04,4.0,Rising,0,Cooling,2.0,Neutral,4,Ample / Loosening,7297.07,21.67,0.9614,0.3019,0.7395,0.22,3.48,5.774,104.9
 2026-12-15,4.0,Rising,0,Cooling,1.0,Tight,4,Ample / Loosening,6967.65,25.26,0.9863,0.3008,0.7327,0.14,3.8,5.875,105.91
 2026-12-16,4.0,Rising,0,Cooling,1.0,Tight,3,Ample / Loosening,6974.08,23.77,0.9698,0.3002,0.734,0.19,3.91,5.875,106.47
-2026-12-17,4.0,Rising,0,Cooling,1.0,Tight,3,Ample / Loosening,7196.60,20.38,0.9259,0.3002,0.7340,0.18,3.89,5.890,105.95
+2026-12-17,4.0,Rising,0,Cooling,1.0,Tight,3,Ample / Loosening,7196.6,20.38,0.9259,0.3002,0.734,0.18,3.89,5.89,105.95
+2026-12-18,4.0,Rising,0,Cooling,1.0,Tight,3,Ample / Loosening,7301.33,17.39,0.8571,0.2956,0.7372,0.17,3.71,5.890,106.44
